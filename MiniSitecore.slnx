@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/MiniSitecore.Api/MiniSitecore.Api.csproj" />
+    <Project Path="src/MiniSitecore.Domain/MiniSitecore.Domain.csproj" />
   </Folder>
 </Solution>
